@@ -1,194 +1,49 @@
-# Site
-repository: sproogen/resume-theme
-favicon: images/favicon.ico
+# Basic Information
+title: Chaeeun Kim
+position: Ph.D. Candidate
+affiliation: University of California, Santa Cruz
+affiliation_link: https://www.ucsc.edu/
+email: ckim151 (at) ucsc.edu
 
-# Content configuration version
-version: 2
+# Search Engine Optimization (SEO)
+# The following information is used to improve the website traffic from search engines, e.g., Google.
+keywords: Chaeeun Kim, UCSC, systems for AI, LLM serving, diffusion model serving, distributed systems, edge computing
+description: Chaeeun Kim is a Ph.D. candidate at the University of California, Santa Cruz, working on systems for AI.
+canonical: https://cekim10.github.io/
 
-# Personal info
-name: Chaeeun Kim
-title: PhD Candidate
-email: ckim151@ucsc.edu
-website: https://cekim10.github.io/
+# Links
+# If you don't need one of them, you may delete the corresponding line.
+google_scholar: https://scholar.google.com/citations?user=Def9aqEAAAAJ&hl=en
+cv_link: assets/files/CV.pdf
+github_link: https://github.com/cekim10
+linkedin: https://www.linkedin.com/in/chaeeun-kim-a0449013b
 
-# Dark Mode (true/false/never)
-darkmode: false
+# Images (e.g., your profile picture and your website's favicon)
+# "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
+avatar: ./images/IMG_6263.jpg
+favicon: ./images/favicon.ico
+favicon_dark: ./images/favicon.ico
 
-# Social links
-# twitter_username: facespics
-github_username:  cekim10
-# stackoverflow_username: "00000001"
-# dribbble_username: jekyll
-# facebook_username: jekyll
-# flickr_username: jekyll
-instagram_username: chaeunice_
-linkedin_username: chaeeun-kim-a0449013b
-# xing_username: jekyll
-# pinterest_username: jekyll
-# youtube_username: globalmtb
-# googleplus_username: +jekyll
-# orcid_username: 0000-0000-0000-0000
+# Footnote
+# You may use the option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
+enable_footnote: true
 
-# Additional icon links
-additional_links:
-- title: homepage
-  icon: fas fa-globe
-  url: https://cekim10.github.io/
-# - title: another link
-#   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&m=free)
-#   url: Link url (eg. https://google.com)
+# Auto Dark Mode
+# You may use the option to disable the automatic dark theme
+auto_dark_mode: false
 
-# Google Analytics and Tag Manager
-# Using more than one of these may cause issues with reporting
-# gtm: "GTM-0000000"
-# gtag: "UA-00000000-0"
-# google_analytics: "UA-00000000-0"
+# Font
+# You can use this option to choose between Serif or Sans Serif fonts.
+font: "Serif" # or "Sans Serif"
 
-# About Section
-# about_title: About Me
-about_profile_image: images/IMG_6263.jpg
-about_content: | # this will include new lines to allow paragraphs
-  Hi, my name is Chaeeun, and I am a fourth-year PhD candidate at the University of California, Santa Cruz. My research interests lie in systems for AI, particularly LLM, agentic AI, and diffusion model serving systems. My current research focuses on fault-tolerant KV cache protection and recovery for long-context and agentic LLM inference. I am also interested in distributed systems, cloud computing, edge computing, and large-scale data processing systems.
-
-content:
-  - title: Publication # Title for the section
-    layout: text # Type of content section (list/text)
-    content: |
-      **[APSys'26]** Rui Zhang, **Chaeeun Kim**, Cheng-Wei Ching, Yi Zhong, and Liting Hu, A Policy-Driven Runtime Layer for Agentic LLM Serving, **Proceedings of the 17th ACM SIGOPS Asia-Pacific Workshop on Systems (APSys'26)**, 2026 [[**PDF**](https://arxiv.org/pdf/2605.27744)]
-      
-      **[SEC'26]** **Chaeeun Kim**, Cheng-Wei Ching, Rohan Pradhan, Chen Qian, and Liting Hu, Zsiga: Adaptive Graph Shaping for Connected Components on Heterogeneous Edge Clusters, **11th Symposium on Edge Computing (SEC 2026)**, 2026 [[**PDF**](https://drive.google.com/file/d/1PhL2w618w4_txNIfdobcJ15uBoRNc3sr/view?usp=sharing)]
-      
-      **[AIOTC'26]** **Chaeeun Kim**, Mukund Ojha, Sakshi Konnur, Saranya Kolachana, and Liting Hu, Commit Before Trust: Transactional Shared Memory for Multi-Agent LLMs, **2026 5th International Conference on Artificial Intelligence, Internet of Things and Cloud Computing Technology (AIOTC)**, [[**PDF**](https://drive.google.com/file/d/1zv4kVTNSkUnLKkjNyYPq4VbvimORNbMZ/view?usp=sharing)] (Best Poster Award)
-    
-      **[ICCIIA'26]** **Chaeeun Kim**, Sallar Farokhia, Jason Macka, Ankur Ahira, and Liting Hu, Real-Time Traffic Data Aggregation for Intelligent Transportation Systems, **2026 2nd International Conference on Computational Intelligence and Image Analysis (ICCIIA 2026)**, [[**PDF**]((https://drive.google.com/file/d/1292rdAUsQIna5fpZm7fNU-715hzVhWOQ/view?usp=sharing))]
-      
-      **[AIOTC'25]** **Chaeeun Kim**, William Self, Nick Wang, Daniel Wen, Chen Qian, and Liting Hu, Creating Personalized Medicine ML Models Using Distributed Learning Via Ray, **2025 4th International Conference on Artificial Intelligence, Internet of Things and Cloud Computing Technology (AIOTC)** [[**PDF**](https://drive.google.com/file/d/1Mh0-hR5N4Pa-Kp6B4iBQFBLEmqBuYsSZ/view?usp=sharing)]
-    
-      **[MLMI'25]** **Chaeeun Kim**, Milind Varma Penumathsa, Sai Venkat Malreddy, Chen Qian, and Liting Hu, Serving Wild DNN Workloads: Hybrid Request Batching Based on Reinforcement Learning, **The 8th International Conference on Machine Learning and Machine Intelligence (MLMI 2025)**, To appear (Best In-Session Presentation Award)
-      
-      **[TMC]** Cheng-Wei Ching, Xin Chen, **Chaeeun Kim**, Tongze Wang, Dong Chen, Dilma Da Silva, and Liting Hu, AgileDART: An Agile and Scalable Edge Stream Processing Engine, **IEEE Transactions on Mobile Computing (IEEE TMC)**, 2025, [[**PDF**](https://arxiv.org/pdf/2407.14953)]
-      
-      **[ICDE'24] Chaeeun Kim**, Changhun Han, and Ha-Myung Park, BTS: Load-Balanced Distributed Union-Find for Finding Connected Components with Balanced Tree Structures, **ICDE 2024 (Acceptance Rate: 25.4%)** [[**PDF**](https://kmudmlab.github.io/assets/papers/ICDE24_cekim.pdf)][[**source code**](https://github.com/cekim10/BTS)]
-      
-      **[PlosOne] Chaeeun Kim**, Changhun Han, and Ha-Myung Park, UniCon: A Unified Star-Operation to Efficiently Find Connected Components on a Cluster of Commodity Hardware, **PLOS ONE**, 2022 [[**PDF**](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0277527)][[**source code**](https://github.com/UniCon2021/UniCon)]
-        
-  - title: Education # Title for the section
-    layout: list # Type of content section (list/text)
-    content:
-      - layout: left
-        title: University of California, Santa Cruz
-        caption: 2023 - Present
-        sub_title: PhD in Computer Science and Engineering
-        description: | # this will include new lines to allow paragraphs
-          - Advisor: Liting Hu and Chen Qian
-          - Expected graduation date: 2027
-      - layout: left
-        title: Kookmin University
-        caption: 2020 - 2022
-        sub_title: MS in Computer Science
-        description: | # this will include new lines to allow paragraphs
-          - Advisor: Ha-Myung Park
-          - Thesis: An Efficient Algorithm for Computing Connected Components of an Enormous Graph using a Commodity Cluster
-      - layout: left
-        title: Kookmin University
-        caption: 2015 - 2020
-        sub_title: BS in Computer Science
-        description: | # this will include new lines to allow paragraphs
-
-  - title: Experience # Title for the section
-    layout: list # Type of content section (list/text)
-    content:
-      - layout: left
-        title: Eazel
-        link: https://eazel.net/
-        sub_title: Data Engineer
-        caption: December 2022 - June 2023 
-        description: | # this will include new lines to allow paragraphs
-          - Crawling art market data (python, socketio, airflow, aws ec2)
-          - Building and implementing data pipeline (spark, redshift, msk, kafka, postgresql(aws rds), emr, airflow, s3)
-          - Processing data (spark)  
-      - layout: left
-        title: Toss Securities
-        link: https://www.tossinvest.com/
-        sub_title: Data Engineer Assistant
-        caption: May 2022 - August 2022 
-        description: | # this will include new lines to allow paragraphs
-          - Developing a data monitoring system (MySQL, Kafka, elasticsearch)
-      - layout: left
-        title: Humanscape
-        link: https://lifex.io/
-        sub_title: Software Engineer Intern
-        caption: June 2019 - August 2019 
-        description: | # this will include new lines to allow paragraphs
-          - Developing frontend and backend of mobile applications (Django, React Native)
-      - layout: left
-        title: ISG Group, UC Irvine
-        link: https://cloudberry.ics.uci.edu/
-        sub_title: Summer Undergraduate Research Intern
-        caption: June 2018 - August 2018 
-        description: | # this will include new lines to allow paragraphs
-          - Developing frontend of Twittermap service (Python, Angular JS, HTML, CSS)
-          - Advisor: Chen Li
-
-  - title: Teaching # Title for the section
-    layout: text # Type of content section (list/text)
-    content: |
-      CSE232B Stream Processing and Machine Learning Systems Design, Teaching Assistant, UC Santa Cruz (Spring 2026)
-      
-      CSE13S Computer Systems and C Programming, Teaching Assistant, UC Santa Cruz (Winter 2025, Winter 2026)
-      
-      CSE80N Introduction to Networking and the Internet, Teaching Assistant, UC Santa Cruz (Fall 2025)
-      
-      CSE130 Principles of Computer Systems Design, Lead Teaching Assistant, UC Santa Cruz (Spring 2024)
-      
-      Database systems, Teaching Assistant, Kookmin University (Spring 2021)
-      
-      Computer Programming, Instructor, Kookmin University (Spring 2020)
-
-  - title: Professional Services # Title for the section
-    layout: text
-    content: |
-      The Journal of Supercomputing, Reviewer (2026)
-      
-      Mathematical Methods of Operations Research, Reviewer (2026)
-  
-  - title: Selected Awards and Grants # Title for the section
-    layout: text # Type of content section (list/text)
-    content: |
-      ACM/IEEE SEC 2026 Student Travel Grant Awards (September 2026)
-      
-      Best Poster Award at AIOTC'26 (July 2026)
-      
-      Best In-Session Presentation Award at MLMI'25 (July 2025)
-      
-      Graduate Student Travel Award from UCSC (June 2024)
-    
-      IEEE ICDE 2024 Student Travel Awards (May 2024)
-      
-      ACM EuroSys 2024 Travel Grant (April 2024)
-  
-  - title: Extra Activity # Title for the section
-    layout: text
-    content: | # this will include new lines to allow paragraphs
-      Science Internship Program Mentor, UCSC (Summer 2026) — *Mentored high school students; the resulting research paper, **“SPADE: Speculative Parallel Asynchronous Decoding on Multi-Edge,”** was accepted to MIT URTC 2026 (to appear).*
-      
-      Administrator of cluster server (10 machines) in DMlab., Kookmin University (March 2023 - February 2022)
-      
-      AWS Certified Cloud Practitioner (June 2020)
-      
-      Coding problem creator for the Coding Competency Certification, Kookmin University (2021)
-  
-
-# Footer
-footer_show_references: false
-# references_title: References on request (Override references text)
-
-# Build settings
-remote_theme: sproogen/resume-theme
-
-sass:
-  sass_dir: _sass
-  style: compressed
-
-plugins:
- - jekyll-seo-tag
+# The following files will be removed from the generated website.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - README_zh_Hans.md
+  - README_zh_Hant.md
+  - README_de.md
+  - LICENSE
+  - minimal-light.gemspec
+  - vendor/

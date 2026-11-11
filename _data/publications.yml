@@ -1,0 +1,64 @@
+conference:
+
+  - title: "Zsiga: Adaptive Graph Shaping for Connected Components on Heterogeneous Edge Clusters"
+    authors: "<strong>Chaeeun Kim</strong>, Cheng-Wei Ching, Rohan Pradhan, Chen Qian, Liting Hu"
+    conference_short: "SEC'26"
+    conference: "The 11th Symposium on Edge Computing <strong>(SEC)</strong>, 2026."
+    pdf: ./assets/files/papers/sec26-zsiga.pdf
+    image: ./assets/img/zsiga.png
+
+  - title: "BTS: Load-Balanced Distributed Union-Find for Finding Connected Components with Balanced Tree Structures"
+    authors: "<strong>Chaeeun Kim</strong>, Changhun Han, Ha-Myung Park"
+    conference_short: "ICDE'24"
+    conference: "IEEE International Conference on Data Engineering <strong>(ICDE)</strong>, 2024. Acceptance rate: 25.4%."
+    pdf: https://kmudmlab.github.io/assets/papers/ICDE24_cekim.pdf
+    code: https://github.com/cekim10/BTS
+    image: ./assets/img/bts.png
+
+journal:
+
+  - title: "AgileDART: An Agile and Scalable Edge Stream Processing Engine"
+    authors: "Cheng-Wei Ching, Xin Chen, <strong>Chaeeun Kim</strong>, Tongze Wang, Dong Chen, Dilma Da Silva, Liting Hu"
+    conference_short: "TMC"
+    conference: "IEEE Transactions on Mobile Computing <strong>(TMC)</strong>, 2025."
+    pdf: https://arxiv.org/pdf/2407.14953
+
+  - title: "UniCon: A Unified Star-Operation to Efficiently Find Connected Components on a Cluster of Commodity Hardware"
+    authors: "<strong>Chaeeun Kim</strong>, Changhun Han, Ha-Myung Park"
+    conference_short: "PLOS ONE"
+    conference: "<strong>PLOS ONE</strong>, 2022."
+    pdf: ./assets/files/papers/plosone22-unicon.pdf
+    code: https://github.com/UniCon2021/UniCon
+
+workshop:
+
+  - title: "A Policy-Driven Runtime Layer for Agentic LLM Serving"
+    authors: "Rui Zhang, <strong>Chaeeun Kim</strong>, Cheng-Wei Ching, Yi Zhong, Liting Hu"
+    conference_short: "APSys'26"
+    conference: "Proceedings of the 17th ACM SIGOPS Asia-Pacific Workshop on Systems <strong>(APSys)</strong>, 2026."
+    pdf: https://arxiv.org/pdf/2605.27744
+
+  - title: "Commit Before Trust: Transactional Shared Memory for Multi-Agent LLMs"
+    authors: "<strong>Chaeeun Kim</strong>, Mukund Ojha, Sakshi Konnur, Saranya Kolachana, Liting Hu"
+    conference_short: "AIOTC'26"
+    conference: "2026 5th International Conference on Artificial Intelligence, Internet of Things and Cloud Computing Technology <strong>(AIOTC)</strong>, 2026."
+    pdf: ./assets/files/papers/aiotc26-commit-before-trust.pdf
+    notes: Best Poster Award
+
+  - title: "Real-Time Traffic Data Aggregation for Intelligent Transportation Systems"
+    authors: "<strong>Chaeeun Kim</strong>, Sallar Farokhia, Jason Macka, Ankur Ahira, Liting Hu"
+    conference_short: "ICCIIA'26"
+    conference: "2026 2nd International Conference on Computational Intelligence and Image Analysis <strong>(ICCIIA)</strong>, 2026."
+    pdf: ./assets/files/papers/icciia26-traffic-aggregation.pdf
+
+  - title: "Creating Personalized Medicine ML Models Using Distributed Learning Via Ray"
+    authors: "<strong>Chaeeun Kim</strong>, William Self, Nick Wang, Daniel Wen, Chen Qian, Liting Hu"
+    conference_short: "AIOTC'25"
+    conference: "2025 4th International Conference on Artificial Intelligence, Internet of Things and Cloud Computing Technology <strong>(AIOTC)</strong>, 2025."
+    pdf: ./assets/files/papers/aiotc25-personalized-medicine.pdf
+
+  - title: "Serving Wild DNN Workloads: Hybrid Request Batching Based on Reinforcement Learning"
+    authors: "<strong>Chaeeun Kim</strong>, Milind Varma Penumathsa, Sai Venkat Malreddy, Chen Qian, Liting Hu"
+    conference_short: "MLMI'25"
+    conference: "The 8th International Conference on Machine Learning and Machine Intelligence <strong>(MLMI)</strong>, 2025. To appear."
+    notes: Best In-Session Presentation Award
