@@ -1,5 +1,12 @@
 conference:
 
+  - title: "Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse"
+    authors: "Yi Zhong, Jinlong Pang, Cheng-Wei Ching, <strong>Chaeeun Kim</strong>, Rui Zhang, Chen Qian, Liting Hu"
+    conference_short: "ICLR'27"
+    conference: "The 15th International Conference on Learning Representations <strong>(ICLR)</strong>, San Francisco, USA, April 2027."
+    pdf: https://openreview.net/pdf?id=OWX14VkewV
+    others: '<a href="https://openreview.net/forum?id=OWX14VkewV" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">OpenReview</a>'
+
   - title: "Zsiga: Adaptive Graph Shaping for Connected Components on Heterogeneous Edge Clusters"
     authors: "<strong>Chaeeun Kim</strong>, Cheng-Wei Ching, Rohan Pradhan, Chen Qian, Liting Hu"
     conference_short: "SEC'26"
